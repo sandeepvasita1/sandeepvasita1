@@ -2,7 +2,6 @@
 <!-- ======================= HEADER ======================= -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sandeepvasita1/sandeepvasita1/main/ChatGPT%20Image%20Sep%2016%2C%202026%2C%2010_13_09%20AM.png" width="100%" />
 </p>
 
 <h1 align="center">👋 Hi, I'm Sandeep Vasita</h1>
